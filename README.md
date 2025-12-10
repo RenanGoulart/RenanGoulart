@@ -13,13 +13,6 @@ Meu nome é **Renan Goulart**. Atualmente, moro em São Paulo - BR e meu objetiv
 - 📚 **Aprendizado Atual:** Arquitetura de Software, Estrutura de Dados, AWS e Go 
 - 🎓 **Formação:** Graduado em análise e desenvolvimento de sistemas pela Fatec
 
-## 📊 Stats
-
-<div align="left">
-  <a href="https://github.com/RenanGoulart">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RenanGoulart&layout=compact&langs_count=7&theme=github_dark"/>
-</div>
-
 ## 🛜 Social
   
 <div>
