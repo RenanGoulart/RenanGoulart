@@ -7,10 +7,10 @@ Meu nome é **Renan Goulart**. Atualmente, moro em São Paulo - BR e meu objetiv
 ## 📝 Informações Detalhadas
 
 - 👤 **Nome:** Renan Goulart
-- 🎂 **Idade:** 21 
+- 🎂 **Idade:** 22
 - 📍 **Localização:** Itaquaquecetuba, SP - Brasil  
-- 💻 **Stack:** React Native, React, Next.js, Typescript, Node.js e Go
-- 📚 **Aprendizado Atual:** Arquitetura de Software, Estrutura de Dados, AWS e Go 
+- 💻 **Stack:** React Native, React, Next.js, Typescript, Node.js
+- 📚 **Aprendizado Atual:** Arquitetura de Software, Estrutura de Dados e AWS 
 - 🎓 **Formação:** Graduado em análise e desenvolvimento de sistemas pela Fatec
 
 ## 🛜 Social
